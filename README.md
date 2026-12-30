@@ -30,4 +30,16 @@ repo to push the code
 |  |
 | ------- |
 | [0258-add-digits](https://github.com/Shyamavagadiya/Leetcode_problems/tree/master/0258-add-digits) |
+## Array
+|  |
+| ------- |
+| [0011-container-with-most-water](https://github.com/Shyamavagadiya/Leetcode_problems/tree/master/0011-container-with-most-water) |
+## Two Pointers
+|  |
+| ------- |
+| [0011-container-with-most-water](https://github.com/Shyamavagadiya/Leetcode_problems/tree/master/0011-container-with-most-water) |
+## Greedy
+|  |
+| ------- |
+| [0011-container-with-most-water](https://github.com/Shyamavagadiya/Leetcode_problems/tree/master/0011-container-with-most-water) |
 <!---LeetCode Topics End-->
